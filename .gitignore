@@ -31,7 +31,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# service account keys
+google-services.json
 
 # typescript
 *.tsbuildinfo
